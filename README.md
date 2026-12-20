@@ -5,4 +5,4 @@
 
 One funny sentence giving a backup plan for when the Wi-Fi dies completely, written by a stdlib-only Python program to `/output/entry.txt`.
 
-When the Wi-Fi dies, I will move into an IKEA display living room at 10:30 with my laptop and 14 meatballs, pretend to test a sofa called Blorpf for six hours, and hold meetings by its fake fireplace until security adopts me.
+When the Wi-Fi dies, I will move rent-free into an IKEA display living room at 10:30 with my laptop and 14 meatballs, pretend to test a sofa called Blorpf for six hours, and hold meetings by its fake fireplace until security adopts me.
